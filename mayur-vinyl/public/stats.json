@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-29T20:01:09.155Z",
+  "generatedAt": "2026-11-30T06:43:42.371Z",
   "window": {
-    "from": "2025-11-29",
-    "to": "2026-11-29"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "contributions": {
-    "total": 4480,
-    "activeDays": 286,
-    "thisYear": 4480,
-    "currentStreak": 6,
+    "total": 4501,
+    "activeDays": 287,
+    "thisYear": 4501,
+    "currentStreak": 7,
     "longestStreak": 87,
     "topRepo": {
       "name": "Forge",
-      "count": 62
+      "count": 83
     }
   },
   "profile": {
@@ -22,10 +22,6 @@
     "followers": 32
   },
   "intensity": [
-    {
-      "d": "2026-08-24",
-      "c": 2
-    },
     {
       "d": "2026-08-25",
       "c": 45
@@ -412,7 +408,11 @@
     },
     {
       "d": "2026-11-29",
-      "c": 20
+      "c": 28
+    },
+    {
+      "d": "2026-11-30",
+      "c": 13
     }
   ]
 }

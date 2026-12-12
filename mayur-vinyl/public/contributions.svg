@@ -27,8 +27,8 @@
   <rect x="328" y="187.08" width="8" height="52.92" fill="#606367" opacity="0.64" rx="1"/>
   <rect x="342" y="204.07" width="8" height="35.93" fill="#54575c" opacity="0.59" rx="1"/>
   <rect x="356" y="221.71" width="8" height="18.29" fill="#484b50" opacity="0.55" rx="1"/>
-  <rect x="370" y="221.05" width="8" height="18.95" fill="#484b50" opacity="0.55" rx="1"/>
-  <rect x="384" y="219.09" width="8" height="20.91" fill="#4a4d51" opacity="0.55" rx="1"/>
+  <rect x="370" y="207.99" width="8" height="32.01" fill="#525459" opacity="0.58" rx="1"/>
+  <rect x="384" y="232.16" width="8" height="7.84" fill="#414348" opacity="0.52" rx="1"/>
   <rect x="398" y="188.39" width="8" height="51.61" fill="#5f6267" opacity="0.63" rx="1"/>
   <rect x="412" y="175.32" width="8" height="64.68" fill="#696b70" opacity="0.67" rx="1"/>
   <rect x="426" y="157.03" width="8" height="82.97" fill="#75787c" opacity="0.71" rx="1"/>
@@ -53,8 +53,8 @@
   <rect x="692" y="149.19" width="8" height="90.81" fill="#7b7d82" opacity="0.73" rx="1"/>
   <rect x="706" y="147.88" width="8" height="92.12" fill="#7c7e82" opacity="0.73" rx="1"/>
   <rect x="720" y="185.77" width="8" height="54.23" fill="#616468" opacity="0.64" rx="1"/>
-  <rect x="734" y="207.33" width="8" height="32.67" fill="#52555a" opacity="0.58" rx="1"/>
-  <rect x="748" y="226.28" width="8" height="13.72" fill="#45484c" opacity="0.54" rx="1"/>
+  <rect x="734" y="202.76" width="8" height="37.24" fill="#55585d" opacity="0.59" rx="1"/>
+  <rect x="748" y="223.01" width="8" height="16.99" fill="#474a4f" opacity="0.54" rx="1"/>
   <text x="31.00" y="262" font-family="'Courier New','Lucida Console',monospace" font-size="10" fill="#686b70" text-anchor="middle" letter-spacing="1">DEC</text>
   <text x="87.00" y="262" font-family="'Courier New','Lucida Console',monospace" font-size="10" fill="#686b70" text-anchor="middle" letter-spacing="1">JAN</text>
   <text x="143.00" y="262" font-family="'Courier New','Lucida Console',monospace" font-size="10" fill="#686b70" text-anchor="middle" letter-spacing="1">FEB</text>
